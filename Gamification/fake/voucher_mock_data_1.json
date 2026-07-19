@@ -1,0 +1,72 @@
+{
+  "products": [
+    { "id": "v001", "platform": "PUBG Mobile", "denomination": "60 UC", "region": "Global", "price": 1.00, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v002", "platform": "PUBG Mobile", "denomination": "325 UC", "region": "Global", "price": 4.50, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v003", "platform": "PUBG Mobile", "denomination": "660 UC", "region": "Global", "price": 8.75, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v004", "platform": "Steam Wallet", "denomination": "$20", "region": "US", "price": 6.50, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v005", "platform": "Steam Wallet", "denomination": "$50", "region": "US", "price": 15.90, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v006", "platform": "Xbox Live", "denomination": "$25 Gift Card", "region": "US", "price": 8.00, "currency": "KWD", "stock_status": "out_of_stock" },
+    { "id": "v007", "platform": "iTunes", "denomination": "$15 Gift Card", "region": "US", "price": 4.90, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v008", "platform": "iTunes", "denomination": "$50 Gift Card", "region": "US", "price": 15.50, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v009", "platform": "DLC - Elden Ring: Shadow of the Erdtree", "denomination": "Standard Edition", "region": "Global", "price": 12.50, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v010", "platform": "PlayStation Network", "denomination": "$10 Wallet", "region": "US", "price": 3.60, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v011", "platform": "PlayStation Network", "denomination": "$25 Wallet", "region": "US", "price": 8.30, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v012", "platform": "Google Play", "denomination": "$10 Gift Card", "region": "US", "price": 3.50, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v013", "platform": "Google Play", "denomination": "$25 Gift Card", "region": "US", "price": 8.20, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v014", "platform": "Free Fire", "denomination": "520 Diamonds", "region": "Global", "price": 5.00, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v015", "platform": "Free Fire", "denomination": "1080 Diamonds", "region": "Global", "price": 9.75, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v016", "platform": "Xbox Game Pass", "denomination": "1 Month Ultimate", "region": "US", "price": 5.50, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v017", "platform": "Xbox Live", "denomination": "$50 Gift Card", "region": "US", "price": 15.80, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v018", "platform": "Roblox", "denomination": "800 Robux", "region": "Global", "price": 3.20, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v019", "platform": "Roblox", "denomination": "1700 Robux", "region": "Global", "price": 6.40, "currency": "KWD", "stock_status": "out_of_stock" },
+    { "id": "v020", "platform": "DLC - EA FC 26 Ultimate Team Points", "denomination": "4600 Points", "region": "Global", "price": 22.00, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v021", "platform": "Nintendo eShop", "denomination": "$20 Card", "region": "US", "price": 6.60, "currency": "KWD", "stock_status": "in_stock" },
+    { "id": "v022", "platform": "Call of Duty Points", "denomination": "2400 CP", "region": "Global", "price": 16.50, "currency": "KWD", "stock_status": "in_stock" }
+  ],
+  "users": [
+    { "user_id": "u001", "name": "Test User A", "wallet_balance": 15.750, "currency": "KWD" },
+    { "user_id": "u002", "name": "Test User B", "wallet_balance": 2.000, "currency": "KWD" },
+    { "user_id": "u003", "name": "Test User C", "wallet_balance": 0.000, "currency": "KWD" },
+    { "user_id": "u004", "name": "Test User D", "wallet_balance": 50.000, "currency": "KWD" },
+    { "user_id": "u005", "name": "Test User E", "wallet_balance": 7.250, "currency": "KWD" }
+  ],
+  "wallet_transactions": [
+    { "id": "t001", "user_id": "u001", "type": "topup", "amount": 20.000, "balance_after": 20.000, "method": "KNET_mock", "reference_order_id": null, "created_at": "2026-07-01T10:00:00Z" },
+    { "id": "t002", "user_id": "u001", "type": "purchase", "amount": -4.500, "balance_after": 15.500, "method": "wallet", "reference_order_id": "o1002", "created_at": "2026-07-02T09:15:00Z" },
+    { "id": "t003", "user_id": "u001", "type": "streak_bonus", "amount": 0.250, "balance_after": 15.750, "method": "system", "reference_order_id": null, "created_at": "2026-07-03T09:16:00Z" },
+    { "id": "t004", "user_id": "u002", "type": "topup", "amount": 5.000, "balance_after": 5.000, "method": "wallet_topup", "reference_order_id": null, "created_at": "2026-07-02T12:00:00Z" },
+    { "id": "t005", "user_id": "u002", "type": "purchase", "amount": -3.000, "balance_after": 2.000, "method": "wallet", "reference_order_id": "o1004", "created_at": "2026-07-02T12:05:00Z" },
+    { "id": "t006", "user_id": "u004", "type": "topup", "amount": 50.000, "balance_after": 50.000, "method": "KNET_mock", "reference_order_id": null, "created_at": "2026-07-05T08:30:00Z" }
+  ],
+  "orders": [
+    { "order_id": "o1001", "user_id": "u001", "product_id": "v002", "amount": 4.50, "payment_method": "wallet", "status": "fulfilled", "player_id": "5123456789", "voucher_code": null, "revealed": null, "revealed_at": null, "created_at": "2026-07-02T09:15:00Z" },
+    { "order_id": "o1002", "user_id": "u002", "product_id": "v004", "amount": 6.50, "payment_method": "KNET_mock", "status": "fulfilled", "player_id": null, "voucher_code": "MOCK-STEAM-9F3K-2D1A", "revealed": true, "revealed_at": "2026-07-03T14:25:10Z", "created_at": "2026-07-03T14:22:00Z" },
+    { "order_id": "o1003", "user_id": "u003", "product_id": "v006", "amount": 8.00, "payment_method": "wallet", "status": "failed", "player_id": null, "voucher_code": null, "revealed": null, "revealed_at": null, "created_at": "2026-07-04T11:05:00Z" },
+    { "order_id": "o1004", "user_id": "u002", "product_id": "v001", "amount": 1.00, "payment_method": "wallet", "status": "fulfilled", "player_id": "5987654321", "voucher_code": null, "revealed": null, "revealed_at": null, "created_at": "2026-07-02T12:05:00Z" },
+    { "order_id": "o1005", "user_id": "u004", "product_id": "v009", "amount": 12.50, "payment_method": "KNET_mock", "status": "fulfilled", "player_id": null, "voucher_code": "MOCK-DLC-ER-7X2Q", "revealed": false, "revealed_at": null, "created_at": "2026-07-05T09:00:00Z" },
+    { "order_id": "o1006", "user_id": "u005", "product_id": "v007", "amount": 4.90, "payment_method": "wallet", "status": "pending", "player_id": null, "voucher_code": null, "revealed": null, "revealed_at": null, "created_at": "2026-07-06T16:40:00Z" },
+    { "order_id": "o1007", "user_id": "u001", "product_id": "v008", "amount": 15.50, "payment_method": "wallet", "status": "fulfilled", "player_id": null, "voucher_code": "MOCK-ITUNES-4K7B-QW2E", "revealed": false, "revealed_at": null, "created_at": "2026-07-07T18:10:00Z" },
+    { "order_id": "o1008", "user_id": "u004", "product_id": "v005", "amount": 15.90, "payment_method": "KNET_mock", "status": "fulfilled", "player_id": null, "voucher_code": "MOCK-STEAM-2AJ9-XZ11", "revealed": true, "revealed_at": "2026-07-06T10:02:45Z", "created_at": "2026-07-06T10:00:00Z" }
+  ],
+  "seller_bundle_purchases": [
+    { "id": "b001", "seller_id": "u001", "bundle_type": "featured_listing", "amount": 2.500, "currency": "KWD", "created_at": "2026-06-25T10:00:00Z" },
+    { "id": "b002", "seller_id": "u001", "bundle_type": "ad_boost", "amount": 1.000, "currency": "KWD", "created_at": "2026-06-28T09:30:00Z" },
+    { "id": "b003", "seller_id": "u001", "bundle_type": "listing_renewal", "amount": 0.750, "currency": "KWD", "created_at": "2026-07-01T14:00:00Z" },
+    { "id": "b004", "seller_id": "u002", "bundle_type": "featured_listing", "amount": 2.500, "currency": "KWD", "created_at": "2026-07-02T11:00:00Z" },
+    { "id": "b005", "seller_id": "u004", "bundle_type": "ad_boost", "amount": 1.000, "currency": "KWD", "created_at": "2026-07-04T16:20:00Z" }
+  ],
+  "mystery_voucher_pool": [
+    { "voucher_id": "mv001", "platform": "Steam Wallet", "denomination": "$5", "currency": "KWD", "cost_to_business": 1.450 },
+    { "voucher_id": "mv002", "platform": "Spotify Premium", "denomination": "1 Month", "currency": "KWD", "cost_to_business": 2.900 },
+    { "voucher_id": "mv003", "platform": "iTunes", "denomination": "$5", "currency": "KWD", "cost_to_business": 1.600 },
+    { "voucher_id": "mv004", "platform": "Netflix Gift Card", "denomination": "$10", "currency": "KWD", "cost_to_business": 3.100 },
+    { "voucher_id": "mv005", "platform": "Talabat Gift Card", "denomination": "3 KWD", "currency": "KWD", "cost_to_business": 3.000 }
+  ],
+  "seller_rewards": [
+    { "seller_id": "u001", "bundle_purchase_count": 3, "next_reward_threshold": 5, "reward_unlocked": false, "reward_voucher_id": null, "reward_scratched": false },
+    { "seller_id": "u002", "bundle_purchase_count": 5, "next_reward_threshold": 5, "reward_unlocked": true, "reward_voucher_id": "mv002", "reward_scratched": false },
+    { "seller_id": "u003", "bundle_purchase_count": 0, "next_reward_threshold": 5, "reward_unlocked": false, "reward_voucher_id": null, "reward_scratched": false },
+    { "seller_id": "u004", "bundle_purchase_count": 6, "next_reward_threshold": 10, "reward_unlocked": true, "reward_voucher_id": "mv004", "reward_scratched": true },
+    { "seller_id": "u005", "bundle_purchase_count": 1, "next_reward_threshold": 5, "reward_unlocked": false, "reward_voucher_id": null, "reward_scratched": false }
+  ]
+}
